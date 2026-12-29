@@ -1,0 +1,10 @@
+Microsoft Learn resource: Get Started with Python Programming: Part 1 - Fundamentals
+Career role: Software Developer
+Level: Beginner | Approximate time: 3 hours 12 minutes
+Source: https://learn.microsoft.com/en-us/training/paths/get-started-with-python-fundamentals/
+
+This Microsoft Learn path introduces Python programming, from writing a first program to organizing reusable logic with functions. Topics include displaying output, accepting user input, working with strings, and storing and manipulating data. It is designed for beginner learners.
+
+Skills and topics covered: Python; Python programming; programming fundamentals; variables; strings; data handling; functions; reusable code; application development.
+
+Suggested use: Start here if you need to build foundational Python skills before working on larger software projects. The course is a Microsoft Learn path and may require a Microsoft account for assessment or progress tracking.

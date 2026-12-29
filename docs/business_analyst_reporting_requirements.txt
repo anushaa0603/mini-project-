@@ -1,0 +1,10 @@
+Microsoft Learn resource: Scope report design requirements
+Career role: Business Analyst
+Level: Intermediate | Approximate time: 30 minutes
+Source: https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/
+
+This Microsoft Learn module teaches learners to determine business goals, identify report audiences, choose report types, and define user interface and user experience requirements for reports. It is listed for Business Analysts and Data Analysts. Prior experience creating reports in Power BI is recommended.
+
+Skills and topics covered: Reporting; report design; Dashboarding; Power BI; Data visualization; business goals; audience analysis; requirements gathering; user interface requirements; user experience requirements; communicating insights through reports.
+
+Suggested use: Use this after learning the basics of Power BI reporting, especially when a role asks you to gather requirements, plan reports, or make dashboards useful to their audience. The course is a Microsoft Learn module and may require a Microsoft account for assessment or progress tracking.

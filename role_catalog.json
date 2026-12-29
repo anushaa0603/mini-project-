@@ -1,0 +1,32 @@
+{
+  "Data Analyst (starter checklist)": {
+    "target_role": "Data Analyst",
+    "role_key": "data_analyst",
+    "required_skills": ["SQL", "Excel", "Dashboarding", "Data analysis", "Communication"],
+    "preferred_skills": ["Python", "Statistics", "Data visualization"],
+    "source_name": "O*NET OnLine: Business Intelligence Analysts (15-2051.01)",
+    "source_url": "https://www.onetonline.org/link/summary/15-2051.01",
+    "source_date": "2026-12-29",
+    "source_note": "Simplified starter checklist based on occupation tasks and common role skills; review it against the actual job posting."
+  },
+  "Business Analyst (starter checklist)": {
+    "target_role": "Business Analyst",
+    "role_key": "business_analyst",
+    "required_skills": ["Data analysis", "Communication", "Reporting", "Critical thinking", "Problem solving"],
+    "preferred_skills": ["SQL", "Excel", "Project management"],
+    "source_name": "O*NET OnLine: Management Analysts (13-1111.00), includes Business Analyst titles",
+    "source_url": "https://www.onetonline.org/link/summary/13-1111.00",
+    "source_date": "2026-12-29",
+    "source_note": "Simplified starter checklist based on O*NET occupation tasks and transferable skills; review it against the actual job posting."
+  },
+  "Software Developer (starter checklist)": {
+    "target_role": "Software Developer",
+    "role_key": "software_developer",
+    "required_skills": ["Python", "Java", "SQL", "JavaScript", "Git", "Software testing", "Documentation", "Problem solving"],
+    "preferred_skills": ["React", "HTML", "CSS", "Docker"],
+    "source_name": "O*NET OnLine: Software Developers (15-1252.00)",
+    "source_url": "https://www.onetonline.org/link/summary/15-1252.00",
+    "source_date": "2026-12-29",
+    "source_note": "Simplified starter checklist drawing on O*NET work tasks and employer-posting technology skills; it is not a universal job specification."
+  }
+}

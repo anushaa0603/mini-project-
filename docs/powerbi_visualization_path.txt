@@ -1,0 +1,3 @@
+Gap skill: Dashboarding.
+Learning resource: Prepare and visualize data with Microsoft Power BI, a Microsoft Learn learning path. It covers connecting to data, transforming and shaping data, and creating interactive visuals in Power BI reports.
+https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/

@@ -1,0 +1,10 @@
+Microsoft Learn resource: Introduction to end-to-end analytics using Microsoft Fabric
+Career role: Business Analyst
+Level: Beginner | Approximate time: 22 minutes
+Source: https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/
+
+This Microsoft Learn module introduces Microsoft Fabric as an end-to-end analytics platform. It covers identifying Fabric capabilities, applying Fabric to enterprise analytics needs, and describing support for AI capabilities. It is suitable for learners who want an introduction to data analysis and data analytics concepts in a business setting.
+
+Skills and topics covered: Data analysis; data analytics; analytics platforms; business analytics; Microsoft Fabric; data teams; AI-assisted analytics.
+
+Suggested use: Start here if you need a short overview of how analytics tools fit together before exploring role-specific data workflows. The course is a Microsoft Learn module and may require a Microsoft account for assessment or progress tracking.

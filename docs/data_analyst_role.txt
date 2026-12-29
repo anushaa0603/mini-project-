@@ -1,0 +1,6 @@
+STARTER ROLE CHECKLIST: DATA ANALYST / BUSINESS INTELLIGENCE ANALYST
+This is a demo checklist, not a universal job specification. Real postings vary.
+Required skills: SQL; Excel; Dashboarding; Data analysis; Communication.
+O*NET describes Business Intelligence Analysts as querying data repositories and generating reports. Listed tasks include maintaining dashboards and databases, analyzing trends, and communicating information to stakeholders. These tasks support this starter checklist; the skills are simplified labels for the app demo.
+Source: O*NET OnLine, Business Intelligence Analysts, occupation 15-2051.01
+https://www.onetonline.org/link/summary/15-2051.01

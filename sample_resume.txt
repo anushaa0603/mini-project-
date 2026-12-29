@@ -1,0 +1,23 @@
+SAMPLE RESUME
+
+Name: Alex Student
+Target role: Entry-Level Data Analyst
+
+SUMMARY
+Recent graduate interested in using data to answer practical business questions. Completed class projects involving spreadsheet reports and data analysis.
+
+SKILLS
+- Excel: intermediate; comfortable with formulas, sorting, filtering, and charts
+- SQL: beginner; can write basic SELECT and WHERE queries
+- Communication: intermediate; presented project findings to classmates
+- Data analysis: beginner; practiced cleaning and summarizing small datasets
+
+PROJECTS
+Student Survey Analysis
+Cleaned a class survey in Excel, summarized responses, and created charts to explain the main patterns. Presented the results in a short class presentation.
+
+EDUCATION
+Bachelor's degree, recent graduate
+
+NOTE
+This is fictional sample content for testing the project. Replace it with your own information before using the app for a personal comparison.

@@ -1,0 +1,3 @@
+Gap skill: SQL.
+Learning resource: Introduction to Transact-SQL, a beginner Microsoft Learn training module. It introduces SQL statements and the SELECT statement. Experience with tables, such as spreadsheets, is helpful before starting.
+https://learn.microsoft.com/en-us/training/modules/query-relational-data/

@@ -1,0 +1,8 @@
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data instead of being explicitly programmed with rules.
+A model is trained on examples, and then it uses what it learned to make predictions on new, unseen data.
+
+There are three main types of machine learning. Supervised learning uses labelled data, such as emails marked as spam or not spam.
+Unsupervised learning finds hidden structure in unlabelled data, such as grouping customers by behaviour.
+Reinforcement learning trains an agent to make decisions by rewarding good actions and penalising bad ones.
+
+Common applications include recommendation systems, fraud detection, medical diagnosis support, and speech recognition.

@@ -1,0 +1,25 @@
+JOB TITLE: Entry-Level Data Analyst
+
+ABOUT THE ROLE
+We are looking for a curious, detail-oriented analyst to help teams understand business performance and make data-informed decisions.
+
+REQUIRED SKILLS
+- SQL for querying and joining data
+- Excel for cleaning data and creating reports
+- Data analysis and attention to detail
+- Communication skills for explaining findings
+- Dashboarding and data visualization
+
+PREFERRED SKILLS
+- Python for data cleaning and analysis
+- Statistics and basic hypothesis testing
+- Power BI for building interactive dashboards
+
+RESPONSIBILITIES
+- Prepare and check datasets
+- Answer questions from business teams
+- Create charts and dashboards
+- Summarize findings in clear written and spoken updates
+
+EXPERIENCE
+This is an entry-level role. Course projects, internships, or other practical experience are welcome.

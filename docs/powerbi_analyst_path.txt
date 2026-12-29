@@ -1,0 +1,3 @@
+Gap skill: Dashboarding. Gap skill: Data analysis.
+Learning resource: Get started with Microsoft data analytics, a Microsoft Learn learning path for the Data Analyst role. It introduces the analytics process and Power BI reports and dashboards. The page lists four modules and no prerequisites.
+https://learn.microsoft.com/en-us/training/paths/get-started-power-bi/

@@ -1,0 +1,86 @@
+{
+  "data_analyst_role.txt": {
+    "document_type": "role_requirements",
+    "career_role": "data_analyst",
+    "institution": "onet",
+    "source_date": "2026-12-29",
+    "source_version": "accessed-2026-12-29"
+  },
+  "sql_intro_resource.txt": {
+    "document_type": "learning_resource",
+    "career_role": "data_analyst",
+    "institution": "microsoft_learn",
+    "source_date": "2026-12-29",
+    "source_version": "accessed-2026-12-29"
+  },
+  "sql_learning_path.txt": {
+    "document_type": "learning_resource",
+    "career_role": "data_analyst",
+    "institution": "microsoft_learn",
+    "source_date": "2026-12-29",
+    "source_version": "accessed-2026-12-29"
+  },
+  "powerbi_analyst_path.txt": {
+    "document_type": "learning_resource",
+    "career_role": "data_analyst",
+    "institution": "microsoft_learn",
+    "source_date": "2026-12-29",
+    "source_version": "accessed-2026-12-29"
+  },
+  "powerbi_visualization_path.txt": {
+    "document_type": "learning_resource",
+    "career_role": "data_analyst",
+    "institution": "microsoft_learn",
+    "source_date": "2026-12-29",
+    "source_version": "accessed-2026-12-29"
+  },
+  "project_synopsis.pdf": {
+    "document_type": "project_synopsis",
+    "career_role": "general",
+    "institution": "ait",
+    "source_date": "unknown",
+    "source_version": "provided-project-file"
+  },
+  "machine_learning.txt": {
+    "document_type": "general_reference",
+    "career_role": "general",
+    "institution": "user-provided",
+    "source_date": "unknown",
+    "source_version": "provided-project-file"
+  },
+  "vector_databases.txt": {
+    "document_type": "general_reference",
+    "career_role": "general",
+    "institution": "user-provided",
+    "source_date": "unknown",
+    "source_version": "provided-project-file"
+  },
+  "business_analyst_fabric.txt": {
+    "source_version": "accessed-2026-12-29",
+    "source_date": "2026-12-29",
+    "institution": "microsoft_learn",
+    "career_role": "business_analyst",
+    "document_type": "learning_resource"
+  },
+  "business_analyst_reporting_requirements.txt": {
+    "source_version": "accessed-2026-12-29",
+    "source_date": "2026-12-29",
+    "institution": "microsoft_learn",
+    "career_role": "business_analyst",
+    "document_type": "learning_resource"
+  },
+  "software_developer_python_fundamentals.txt": {
+    "source_version": "accessed-2026-12-29",
+    "source_date": "2026-12-29",
+    "institution": "microsoft_learn",
+    "career_role": "software_developer",
+    "document_type": "learning_resource"
+  },
+  "software_developer_git_github.txt": {
+    "source_version": "accessed-2026-12-29",
+    "source_date": "2026-12-29",
+    "institution": "github_skills",
+    "career_role": "software_developer",
+    "document_type": "learning_resource"
+  }
+}

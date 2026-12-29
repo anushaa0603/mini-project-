@@ -1,0 +1,136 @@
+{
+  "SQL": [
+    "sql",
+    "structured query language",
+    "sql queries",
+    "t-sql",
+    "transact-sql",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "sql server",
+    "database queries"
+  ],
+  "Excel": [
+    "excel",
+    "microsoft excel",
+    "spreadsheet analysis",
+    "pivot tables",
+    "pivottables"
+  ],
+  "Dashboarding": [
+    "dashboarding",
+    "dashboard",
+    "dashboards",
+    "power bi",
+    "tableau",
+    "looker studio",
+    "looker",
+    "interactive reports",
+    "business intelligence dashboards"
+  ],
+  "Data analysis": [
+    "data analysis",
+    "data analytics",
+    "analyze data",
+    "analyse data",
+    "analyzed data",
+    "analysed data",
+    "data interpretation"
+  ],
+  "Data visualization": [
+    "data visualization",
+    "data visualisation",
+    "visualization",
+    "visualisation",
+    "charts and graphs",
+    "visual analytics"
+  ],
+  "Data cleaning": [
+    "data cleaning",
+    "data cleansing",
+    "cleaning data",
+    "data preparation",
+    "data wrangling"
+  ],
+  "Communication": [
+    "communication",
+    "communicated",
+    "presented findings",
+    "presentation skills",
+    "stakeholder communication",
+    "written communication",
+    "verbal communication",
+    "communicate insights"
+  ],
+  "Python": [
+    "python",
+    "python programming"
+  ],
+  "R": [
+    "r programming",
+    "r language"
+  ],
+  "Statistics": [
+    "statistics",
+    "statistical analysis",
+    "statistical methods"
+  ],
+  "Google Sheets": [
+    "google sheets",
+    "google spreadsheet"
+  ],
+  "Power Query": [
+    "power query"
+  ],
+  "DAX": [
+    "dax",
+    "data analysis expressions"
+  ],
+  "Reporting": [
+    "reporting",
+    "business reporting",
+    "analytical reports"
+  ],
+  "Critical thinking": [
+    "critical thinking",
+    "analytical thinking"
+  ],
+  "Problem solving": [
+    "problem solving",
+    "problem-solving",
+    "troubleshooting"
+  ],
+  "Machine learning": [
+    "machine learning",
+    "ml models"
+  ],
+  "Project management": [
+    "project management",
+    "project coordination"
+  ],
+  "Java": [
+    "java programming"
+  ],
+  "JavaScript": [
+    "javascript",
+    "js programming"
+  ],
+  "HTML": [
+    "html",
+    "hypertext markup language"
+  ],
+  "CSS": [
+    "css",
+    "cascading style sheets"
+  ],
+  "Git": [
+    "git",
+    "version control"
+  ],
+  "React": [
+    "react",
+    "react.js",
+    "reactjs"
+  ]
+}

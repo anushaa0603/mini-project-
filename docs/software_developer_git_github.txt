@@ -1,0 +1,10 @@
+GitHub Skills resource: Introduction to Git and Introduction to GitHub
+Career role: Software Developer
+Level: Beginner-friendly, interactive practice
+Source: https://skills.github.com/
+
+GitHub Skills provides interactive courses for learning GitHub. Its beginner offerings include Introduction to GitHub, covering the basics of working with repositories, and Introduction to Git, which practices Git version control using the command line and Visual Studio Code.
+
+Skills and topics covered: Git; version control; GitHub; repositories; command line; Visual Studio Code; collaboration; source-code history.
+
+Suggested use: Learn Git and GitHub alongside programming. Practice saving changes, reviewing history, and working with repositories. GitHub Skills courses are interactive and may ask you to sign in to GitHub.
